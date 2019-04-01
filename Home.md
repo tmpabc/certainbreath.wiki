@@ -23,7 +23,7 @@ Welcome to the Certain Breath wiki!
 
 ## Software
 
-* Code structure
-* Host functionality
-* Server functionality
-* Client functionality
+* [Code structure](https://github.com/tmpabc/certainbreath/wiki/Code-structure)
+* [Host functionality](https://github.com/tmpabc/certainbreath/wiki/Host-functionality)
+* [Server functionality](https://github.com/tmpabc/certainbreath/wiki/Server-functionality)
+* [Client functionality](https://github.com/tmpabc/certainbreath/wiki/Client-functionality)
