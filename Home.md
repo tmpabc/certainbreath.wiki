@@ -8,8 +8,8 @@ Welcome to the Certain Breath wiki!
 
 ## Project information
 
-* Our goal
-* Product indroduction
+* [Our goal](https://github.com/tmpabc/certainbreath/wiki/Our-goal)
+* Product introduction
 
 ## Hardware
 
