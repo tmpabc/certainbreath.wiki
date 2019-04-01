@@ -1,4 +1,4 @@
-The main goal with the pressure pad was to create robust and reliable hardware compromising of all sensors and actuators. The original design specification is outlined in figure 1. Pressure sensors were placed on the two sides to cover the whole width of the pad. Temperature sensors were placed at the upper and lower back, whilst motors were placed around the shoulders. 
+The main goal with the pressure pad was to create robust and reliable hardware compromising of all sensors and actuators. The original design specification is outlined in figure 1. Pressure sensors were placed on the two sides to cover the whole width of the pad. Temperature sensors were placed at the upper and lower back, whilst motors were placed around the shoulders. The final pad was sandwidched in between two other sheets, creating a 3 layer flexible pressure pad. 
 
 ![Pressure pad](https://github.com/tmpabc/certainbreath/blob/master/resources/images/sheet.png)
 **Figure 1** - Initial design specification
