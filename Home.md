@@ -9,7 +9,7 @@ Welcome to the Certain Breath wiki!
 ## Project information
 
 * [Summary](https://github.com/tmpabc/certainbreath/wiki/Summary)
-* [Device functionality] (https://github.com/tmpabc/certainbreath/wiki/Device-Functionality)
+* [Device functionality](https://github.com/tmpabc/certainbreath/wiki/Device-Functionality)
 
 ## Hardware
 
