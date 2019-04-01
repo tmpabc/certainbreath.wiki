@@ -2,7 +2,7 @@ Our project was focused on the design and assembly of a baby monitor system base
 
 Figure 1. depicts a simple block diagram of our hardware. Using two separate FSRs and two separate thermistors, we connected all input channels into an analogue multiplexer for minimising complexity in the digitalisation process. Analogue channels were then passed through an amplifier and fed into an analogue-to-digital converter. All these components laid down on a in-house made PCB. The PCB was then connected on the Raspberry with a 40-pin connector (for maximum durability). 
 
-![Top-level diagram](https://i.imgur.com/MQ5EFxf.png)
+![Top-level diagram](resources/images/toplevel.png)
 
 Figure 1 – Top level hardware layout
  
