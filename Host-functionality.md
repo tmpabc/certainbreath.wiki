@@ -29,8 +29,8 @@ The majority of host functionality is implemented in a parallel manner using the
 
 ### Data analysis timers
 
-* [Pressure analysis timer] (https://github.com/tmpabc/certainbreath/wiki/Pressure-analysis-timer)
-* [Temperature analysis timer] (https://github.com/tmpabc/certainbreath/wiki/Temperature-analysis-timer)
+* [Pressure analysis timer](https://github.com/tmpabc/certainbreath/wiki/Pressure-analysis-timer)
+* [Temperature analysis timer](https://github.com/tmpabc/certainbreath/wiki/Temperature-analysis-timer)
 
 
 
