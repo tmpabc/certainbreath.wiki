@@ -13,13 +13,14 @@ Welcome to the Certain Breath wiki!
 
 ## Hardware
 
-* Prototype parts
-* PCB parts
+* Part selection
+* Prototype board
+* Pressure pad
 
 ## Electronics
 
 * Circuit design
-* PCB design
+* PCB layout
 
 ## Software
 
@@ -27,3 +28,8 @@ Welcome to the Certain Breath wiki!
 * [Host functionality](https://github.com/tmpabc/certainbreath/wiki/Host-functionality)
 * [Server functionality](https://github.com/tmpabc/certainbreath/wiki/Server-functionality)
 * [Client functionality](https://github.com/tmpabc/certainbreath/wiki/Client-functionality)
+
+## Conclusion
+
+* Discussions
+* Further readings
