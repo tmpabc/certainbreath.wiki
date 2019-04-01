@@ -13,9 +13,9 @@ Welcome to the Certain Breath wiki!
 
 ## Hardware
 
-* [Part selection](https://github.com/tmpabc/certainbreath/wiki/Summary)
-* [Prototype board](https://github.com/tmpabc/certainbreath/wiki/Summary)
-* [Pressure pad](https://github.com/tmpabc/certainbreath/wiki/Summary)
+* [Part selection](https://github.com/tmpabc/certainbreath/wiki/Part-selection)
+* [Prototype board](https://github.com/tmpabc/certainbreath/wiki/Prototype-board)
+* [Pressure pad](https://github.com/tmpabc/certainbreath/wiki/Pressure-pad)
 
 ## Electronics
 
