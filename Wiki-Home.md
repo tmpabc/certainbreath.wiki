@@ -6,6 +6,11 @@ Welcome to the Certain Breath wiki!
 
 # Content
 
+## Project information
+
+* Our goal
+* Product indroduction
+
 ## Hardware
 
 * Prototype parts
