@@ -8,7 +8,7 @@ Kerdcharoen et al. (4) provided a detailed analysis of the design and implementa
 
 References:
 
-1 - https://www.nannymonitor.co.uk/
-2 - Chen, Zhu, Nemoto, Kanemitsu, Kitamura, and Yamakoshi. "Unconstrained Detection of Respiration Rhythm and Pulse Rate with One Under-pillow Sensor during Sleep." Medical and Biological Engineering and Computing 43.2 (2005): 306-12. Web.
-3 - Kwak, Yeon Hwa, Kim, Jinyong, and Kim, Kunnyun. "Sleep Monitoring Sensor Using Flexible Metal Strain Gauge." Japanese Journal of Applied Physics 57.5S (2018): 4. Web.
-4 - Lokavee, S., N. Watthanawisuth, J. P Mensing, and T. Kerdcharoen. "Sensor Pillow System: Monitoring Cardio-respiratory and Posture Movements during Sleep." 4th 2011 Biomedical Engineering International Conference (2012): 71-75. Web.
+*1 - https://www.nannymonitor.co.uk/
+*2 - Chen, Zhu, Nemoto, Kanemitsu, Kitamura, and Yamakoshi. "Unconstrained Detection of Respiration Rhythm and Pulse Rate with One Under-pillow Sensor during Sleep." Medical and Biological Engineering and Computing 43.2 (2005): 306-12. Web.
+*3 - Kwak, Yeon Hwa, Kim, Jinyong, and Kim, Kunnyun. "Sleep Monitoring Sensor Using Flexible Metal Strain Gauge." Japanese Journal of Applied Physics 57.5S (2018): 4. Web.
+*4 - Lokavee, S., N. Watthanawisuth, J. P Mensing, and T. Kerdcharoen. "Sensor Pillow System: Monitoring Cardio-respiratory and Posture Movements during Sleep." 4th 2011 Biomedical Engineering International Conference (2012): 71-75. Web.
