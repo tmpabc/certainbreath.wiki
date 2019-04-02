@@ -32,4 +32,4 @@ Welcome to the Certain Breath wiki!
 ## Conclusion
 
 * Discussions
-* Further readings
+* [Further reading](https://github.com/tmpabc/certainbreath/wiki/Further-reading)
