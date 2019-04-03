@@ -31,5 +31,5 @@ Welcome to the Certain Breath wiki!
 
 ## Conclusion
 
-* Discussions
+* [Discussions & Division of work](https://github.com/tmpabc/certainbreath/wiki/Discussions)
 * [Further reading](https://github.com/tmpabc/certainbreath/wiki/Further-reading)
