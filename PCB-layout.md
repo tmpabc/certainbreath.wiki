@@ -8,5 +8,4 @@ Image showing the PCB template used. The top layer holds the multiplexer, ADC an
 
 The bottom layer holds the amplifier and the remaining resistors. Note: All pin connections are made on the bottom. VIAs used were 1 mm in diametre for easy access. Traces approx 0.35 mm wide.  
 
-
 ![](https://github.com/tmpabc/certainbreath/blob/master/resources/images/bottomlayer.png)
