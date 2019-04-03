@@ -10,7 +10,7 @@ Welcome to the Certain Breath wiki!
 
 * [Summary](https://github.com/tmpabc/certainbreath/wiki/Summary)
 * [Device functionality](https://github.com/tmpabc/certainbreath/wiki/Device-Functionality)
-
+* [Component list](https://github.com/tmpabc/certainbreath/wiki/Component-list)
 ## Hardware
 
 * [Part selection](https://github.com/tmpabc/certainbreath/wiki/Part-selection)
