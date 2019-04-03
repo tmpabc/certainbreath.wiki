@@ -19,8 +19,8 @@ Welcome to the Certain Breath wiki!
 
 ## Electronics
 
-* Circuit design
-* PCB layout
+* [Circuit design](https://github.com/tmpabc/certainbreath/wiki/Circuit-design)
+* [PCB layout](https://github.com/tmpabc/certainbreath/wiki/PCB-layout)
 
 ## Software
 
