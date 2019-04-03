@@ -1,5 +1,10 @@
 # Top layer #
+
+Image showing the PCB template used. The top layer holds the multiplexer, ADC and output switches, it also has one resistor, connected to thermistor #1.
+
 ![](https://github.com/tmpabc/certainbreath/blob/master/resources/images/toplayer.png)
+
+The bottom layer holds the amplifier and the remaining resistors. Note: All pin connections are made on the bottom. VIAs used were 1 mm in diametre for easy access. Traces approx 0.35 mm wide.  
 
 # Bottom layer #
 ![](https://github.com/tmpabc/certainbreath/blob/master/resources/images/bottomlayer.png)
