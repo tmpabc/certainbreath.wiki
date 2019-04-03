@@ -1,0 +1,7 @@
+In this project we were using analogue sensors with changing resistance, therefore, the simplest circuit design we could come up with was to build voltage dividers with calibrated reference (see: Prototype board). 
+
+Our circuit was using surface mount devices (SMD) to make it more compact. As it was previously discussed, we picked a 13-bit ADC to convert our analogue voltages to digital. We used a low power LM358 operational amplifier, one of the simplest amplifiers available. We did not require a high gain (final choice was 1.3), it was more important for us to match impedance. For selecting the input device, we picked an analogue multiplexer from Texas Instruments. 
+
+For the output sensors we selected two 2-way switches, turning voltage supply on and off for the LED and the motors. We also made a ribbon cable connection from the PCB to the pressure pad. 
+
+A full component list and some pricing can be seen [here]().
