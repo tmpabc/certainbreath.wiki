@@ -12,3 +12,5 @@ Received bytes were converted and scaled, followed by an analysis done on the in
 The webaplication providing two graphs of temperature and pressure was created for the convenience of the parent, which can be accesed from either a phone or a PC. 
 
 The final product was sanwidched between 3 Plastazone lightweith foam sheets. This provided conveninece and easy installation into a crib or a bed. 
+
+![Main](resources/images/Main.jpg)
