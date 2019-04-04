@@ -13,4 +13,4 @@ The webaplication providing two graphs of temperature and pressure was created f
 
 The final product was sanwidched between 3 Plastazone lightweith foam sheets. This provided conveninece and easy installation into a crib or a bed. 
 
-![Main](https://github.com/tmpabc/certainbreath/blob/master/resources/images/resources/images/Main.jpg)
+![Main](https://github.com/tmpabc/certainbreath/blob/master/resources/images/Main.jpg)
