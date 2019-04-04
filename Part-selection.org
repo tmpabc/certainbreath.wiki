@@ -4,4 +4,4 @@ Our circuit was using surface mount devices (SMD) to make it more compact. As it
 
 For the output sensors we selected two 2-way switches, turning voltage supply on and off for the LED and the motors. We also made a ribbon cable connection from the PCB to the pressure pad. 
 
-A full component list and some pricing can be seen [here](https://github.com/tmpabc/certainbreath/wiki/Component-list).
+A full component list and some pricing can be seen [[https://github.com/tmpabc/certainbreath/wiki/Component-list][here]].
