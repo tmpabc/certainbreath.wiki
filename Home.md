@@ -1,7 +1,7 @@
 # Certain Breath wiki Home
 
 Welcome to the Certain Breath wiki!
-![Certain Breath logo](resources/images/CertainBreath_banner.png)
+![Certain Breath logo](//resources/images/CertainBreath_banner.png)
 
 ***
 
