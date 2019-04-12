@@ -29,6 +29,9 @@ Welcome to the Certain Breath wiki!
 * [Server functionality](https://github.com/tmpabc/certainbreath/wiki/Server-functionality)
 * [Client functionality](https://github.com/tmpabc/certainbreath/wiki/Client-functionality)
 
+## Testing
+* [Function testing](https://github.com/tmpabc/certainbreath/wiki/Function-testing)
+
 ## Conclusion
 
 * [Discussions & Division of work](https://github.com/tmpabc/certainbreath/wiki/Discussions)
