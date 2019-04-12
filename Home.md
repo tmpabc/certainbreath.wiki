@@ -2,7 +2,7 @@
   <b>Certain Breath Wiki Home:</b><br>
   <i>Welcome to the Certain Breath wiki!</i><br>
   <br><br>
-  <img src="https://github.com/tmpabc/certainbreath/blob/master/resources/images/CertainBreath_wiki.png" align="middle">
+  <img src="https://github.com/tmpabc/certainbreath/blob/master/resources/images/CertainBreath_wiki.png" align="middle" width=300>
 </p>
 
 # Content
