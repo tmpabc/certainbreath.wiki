@@ -1,10 +1,10 @@
-<center># Certain Breath wiki Home
+<p align="center">
+  <b>Certain Breath Wiki Home:</b><br>
+  <i>Welcome to the Certain Breath wiki!</i><br>
+  <br><br>
+  <img src="https://github.com/tmpabc/certainbreath/blob/master/resources/images/CertainBreath_wiki.png" align="middle">
+</p>
 
-Welcome to the Certain Breath wiki!
-![Certain Breath logo](https://github.com/tmpabc/certainbreath/blob/master/resources/images/CertainBreath_banner.png)
-
-***
-</center>
 # Content
 
 ## Project information
