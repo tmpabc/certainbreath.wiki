@@ -11,6 +11,6 @@ For digitalisation we used the Serial Peripheral Interface (SPI) on the Raspberr
 Received bytes were converted and scaled, followed by an analysis done on the incoming data. Certain threshold conditions were created for the various alert cases: breathing stopped, hyperventilation detected, loss of cabin pressure and sleep mode (no alarm is triggered). An alarm signal was sent out once any of these thresholds were exceeded, turning on two vibration motors and an indicator LED. An alert message was also sent through our web application. 
 The webaplication providing two graphs of temperature and pressure was created for the convenience of the parent, which can be accesed from either a phone or a PC. 
 
-The final product was sanwidched between 3 Plastazone lightweith foam sheets. This provided conveninece and easy installation into a crib or a bed. 
+The final product was sandwiched between 3 Plastazone lightweith foam sheets. This provided conveninece and easy installation into a crib or a bed. 
 
 ![Main](https://github.com/tmpabc/certainbreath/blob/master/resources/images/Main.jpg)
